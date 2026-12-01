@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS scm_db;
+DROP USER IF EXISTS 'root'@'localhost';
